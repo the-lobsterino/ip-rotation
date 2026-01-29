@@ -45,3 +45,6 @@ Issues = "https://github.com/jcarlosroldan/ip-rotation/issues"
 [tool.setuptools.packages.find]
 where = ["src"]
 include = ["ip_rotation*"]
+
+[tool.setuptools.dynamic]
+version = {attr = "ip_rotation._version.__version__"}
