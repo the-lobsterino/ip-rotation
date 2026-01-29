@@ -38,9 +38,9 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/clawdbot/ip-rotation"
-Repository = "https://github.com/clawdbot/ip-rotation"
-Issues = "https://github.com/clawdbot/ip-rotation/issues"
+Homepage = "https://github.com/orbschat/ip-rotation"
+Repository = "https://github.com/orbschat/ip-rotation"
+Issues = "https://github.com/orbschat/ip-rotation/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
