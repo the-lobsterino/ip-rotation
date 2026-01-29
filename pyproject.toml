@@ -40,9 +40,9 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/juancroldan/ip-rotation"
-Repository = "https://github.com/juancroldan/ip-rotation"
-Issues = "https://github.com/juancroldan/ip-rotation/issues"
+Homepage = "https://github.com/jcarlosroldan/ip-rotation"
+Repository = "https://github.com/jcarlosroldan/ip-rotation"
+Issues = "https://github.com/jcarlosroldan/ip-rotation/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]

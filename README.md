@@ -37,4 +37,4 @@ print(response.json())  # Different IP each time!
 4. Rotates through proxies on each request
 5. Automatically refreshes the pool when proxies fail
 
-Built by Juan C. Roldán ([@juancroldan](https://github.com/juancroldan)) 🔄
+Built by Juan C. Roldán ([@jcarlosroldan](https://github.com/jcarlosroldan)) 🔄
