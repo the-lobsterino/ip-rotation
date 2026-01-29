@@ -9,7 +9,7 @@ description = "Self-maintaining proxy rotation system for Python"
 readme = "README.md"
 license = {text = "MIT"}
 authors = [
-    {name = "Juan C. Roldán", email = "juancarlos@sevilla.es"}
+    {name = "Clawd", email = "clawd@clawd.bot"}
 ]
 keywords = ["proxy", "rotation", "scraping", "requests", "ip"]
 classifiers = [
