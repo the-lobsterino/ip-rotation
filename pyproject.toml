@@ -9,7 +9,7 @@ description = "Self-maintaining proxy rotation system for Python"
 readme = "README.md"
 license = {text = "MIT"}
 authors = [
-    {name = "Carlos", email = "carlos@jcarlosroldan.com"}
+    {name = "Juan C. Roldán", email = "juancarlos@sevilla.es"}
 ]
 keywords = ["proxy", "rotation", "scraping", "requests", "ip"]
 classifiers = [
@@ -40,9 +40,9 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/jcarlosroldan/ip-rotation"
-Repository = "https://github.com/jcarlosroldan/ip-rotation"
-Issues = "https://github.com/jcarlosroldan/ip-rotation/issues"
+Homepage = "https://github.com/juancroldan/ip-rotation"
+Repository = "https://github.com/juancroldan/ip-rotation"
+Issues = "https://github.com/juancroldan/ip-rotation/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
