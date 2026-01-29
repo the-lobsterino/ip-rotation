@@ -35,8 +35,6 @@ socks = ["PySocks>=1.7.0"]
 dev = [
     "pytest>=7.0.0",
     "pytest-cov>=4.0.0",
-    "black>=23.0.0",
-    "ruff>=0.1.0",
 ]
 
 [project.urls]
@@ -47,14 +45,3 @@ Issues = "https://github.com/jcarlosroldan/ip-rotation/issues"
 [tool.setuptools.packages.find]
 where = ["src"]
 include = ["ip_rotation*"]
-
-[tool.setuptools.dynamic]
-version = {attr = "ip_rotation._version.__version__"}
-
-[tool.black]
-line-length = 100
-target-version = ["py38"]
-
-[tool.ruff]
-line-length = 100
-select = ["E", "F", "W", "I"]
