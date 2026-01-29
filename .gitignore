@@ -26,3 +26,8 @@ venv/
 .coverage
 htmlcov/
 .ruff_cache/
+
+.venv/
+*.egg
+.coverage
+htmlcov/

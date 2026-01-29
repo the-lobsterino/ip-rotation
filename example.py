@@ -3,9 +3,9 @@
 Example usage of IP Rotation library.
 """
 import sys
-sys.path.insert(0, '.')
+sys.path.insert(0, 'src')
 
-from src import RotatingSession, PoolConfig
+from ip_rotation import RotatingSession, PoolConfig
 
 def main():
     print("🔄 IP Rotation Example\n")
