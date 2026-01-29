@@ -22,7 +22,7 @@ from .simple import (
     stats, refresh, close
 )
 
-__version__ = "0.1.0"
+from ip_rotation._version import __version__
 __all__ = [
     # Classes
     "ProxyDiscovery",

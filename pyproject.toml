@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ip-rotation"
-version = "0.1.0"
+dynamic = ["version"]
 description = "Self-maintaining proxy rotation system for Python"
 readme = "README.md"
 license = {text = "MIT"}
@@ -47,6 +47,9 @@ Issues = "https://github.com/juancroldan/ip-rotation/issues"
 [tool.setuptools.packages.find]
 where = ["src"]
 include = ["ip_rotation*"]
+
+[tool.setuptools.dynamic]
+version = {attr = "ip_rotation._version.__version__"}
 
 [tool.black]
 line-length = 100
